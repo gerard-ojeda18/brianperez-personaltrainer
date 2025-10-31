@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power Up: Mejorando Juntos - Brian Perez Personal Trainer</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='10' y='10' width='10' height='50' fill='%230d5e8c'/%3E%3Crect x='80' y='10' width='10' height='50' fill='%230d5e8c'/%3E%3Crect x='10' y='30' width='80' height='10' fill='%230d5e8c'/%3E%3Crect x='10' y='50' width='80' height='10' fill='%230d5e8c'/%3E%3Cpath d='M 50 40 L 45 50 L 40 65 L 40 75 L 42 75 L 42 65 L 45 55 L 50 60 L 55 55 L 58 65 L 58 75 L 60 75 L 60 65 L 55 50 Z' fill='%23ffffff'/%3E%3Ccircle cx='50' cy='35' r='8' fill='%23ffffff'/%3E%3C/svg%3E">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo-section">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='10' y='10' width='10' height='50' fill='%230d5e8c'/%3E%3Crect x='80' y='10' width='10' height='50' fill='%230d5e8c'/%3E%3Crect x='10' y='30' width='80' height='10' fill='%230d5e8c'/%3E%3Crect x='10' y='50' width='80' height='10' fill='%230d5e8c'/%3E%3Cpath d='M 50 40 L 45 50 L 40 65 L 40 75 L 42 75 L 42 65 L 45 55 L 50 60 L 55 55 L 58 65 L 58 75 L 60 75 L 60 65 L 55 50 Z' fill='%23ffffff'/%3E%3Ccircle cx='50' cy='35' r='8' fill='%23ffffff'/%3E%3C/svg%3E" alt="Power Up Logo" class="logo">
+                <div class="brand">
+                    <h1>Power Up</h1>
+                    <p>Mejorando Juntos</p>
+                </div>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#comunicacion">Comunicación</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#credenciales">Sobre Mí</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Transforma Tu Cuerpo, Transforma Tu Vida</h2>
+            <p>Entrenamiento personalizado con Brian Perez - Coach especialista en cambios físicos</p>
+        </div>
+    </section>
+
+    <section class="services" id="servicios">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>🌐 Servicio Básico Online</h3>
+                    <div class="price">$40.000</div>
+                    <p>Entrenamiento completamente virtual diseñado para adaptarse a tu rutina. Incluye rutinas personalizadas, seguimiento semanal, planificación nutricional básica y acceso directo conmigo vía WhatsApp y Google Meet. Perfecto para quienes buscan flexibilidad y resultados desde la comodidad de su hogar.</p>
+                </div>
+                <div class="service-card">
+                    <h3>💪 Servicio Presencial</h3>
+                    <div class="price">$50.000</div>
+                    <p>Entrenamiento personalizado cara a cara para maximizar tus resultados. Supervisión directa de cada ejercicio, corrección de técnica en tiempo real, motivación constante y planificación integral de entrenamiento y nutrición. La mejor opción para quienes buscan atención personalizada y compromiso total.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="communication" id="comunicacion">
+        <div class="container">
+            <h2 class="section-title">Métodos de Comunicación y Evaluación</h2>
+            <div class="comm-grid">
+                <div class="comm-item">
+                    <h4>📱 WhatsApp</h4>
+                    <p>Comunicación directa e instantánea para resolver dudas, compartir avances y mantener la motivación día a día. Disponible para consultas rápidas y seguimiento continuo.</p>
+                </div>
+                <div class="comm-item">
+                    <h4>💻 Google Meet</h4>
+                    <p>Videollamadas programadas para evaluaciones detalladas, ajustes de rutina y sesiones de entrenamiento online. Conexión cara a cara sin importar la distancia.</p>
+                </div>
+                <div class="comm-item">
+                    <h4>📋 Formulario de Preguntas</h4>
+                    <p>Cuestionario inicial completo para conocer tu historial, objetivos, limitaciones y preferencias. Base fundamental para crear tu plan personalizado.</p>
+                </div>
+                <div class="comm-item">
+                    <h4>📊 Reporte Semanal</h4>
+                    <p>Seguimiento detallado de tu progreso con mediciones, análisis de resultados y ajustes necesarios. Mantén la visibilidad de tus logros semana a semana.</p>
+                </div>
+                <div class="comm-item">
+                    <h4>🥗 Planificación de Alimentación</h4>
+                    <p>Plan nutricional adaptado a tus necesidades, objetivos y estilo de vida. Orientación sobre qué comer, cuándo y en qué cantidades para optimizar tus resultados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="motivation">
+        <div class="container">
+            <h2>¡Tu Momento es AHORA!</h2>
+            <p>
+                Si tienes entre 20 y 50 años y estás listo para transformar tu vida, este es tu momento. No importa si eres hombre o mujer, si nunca has entrenado o si lo dejaste hace tiempo. Cada día que pasa es una oportunidad perdida para sentirte mejor, más fuerte, más saludable. Bajar de peso no es solo cambiar tu físico, es recuperar tu confianza, tu energía y tu mejor versión. Yo estaré contigo en cada paso, celebrando cada victoria y superando cada obstáculo. No esperes el lunes perfecto, no esperes el año nuevo. Comienza hoy. ¡Mejoremos juntos! 💪
+            </p>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    ¿Cuál es la diferencia entre el servicio online y presencial?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    El servicio online te brinda total flexibilidad para entrenar desde cualquier lugar con seguimiento virtual, mientras que el presencial incluye mi supervisión directa durante tus entrenamientos, corrección de técnica en tiempo real y mayor personalización. Ambos incluyen planificación completa y seguimiento semanal.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    ¿Estás disponible 24/7?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    Sí, puedes escribirme en cualquier momento por WhatsApp. Respondo consultas durante todo el día y estoy comprometido a resolver tus dudas lo antes posible, aunque las respuestas más extensas las programamos en horarios establecidos.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    ¿Necesito experiencia previa para empezar?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    ¡Para nada! Trabajo con personas de todos los niveles, desde principiantes absolutos hasta atletas avanzados. Tu programa se diseña específicamente para tu nivel actual y progresamos gradualmente según tu evolución.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    ¿Qué incluye el plan de alimentación?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    Incluye una guía nutricional personalizada con recomendaciones de alimentos, cantidades, horarios y tips para mantener una alimentación balanceada acorde a tus objetivos. No es una dieta estricta, sino un estilo de vida sostenible.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    ¿Cuánto tiempo toma ver resultados?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    Los primeros cambios se notan en 2-3 semanas (más energía, mejor sueño), los cambios físicos visibles generalmente en 4-6 semanas, y transformaciones significativas en 12 semanas con consistencia. Cada cuerpo es diferente, pero el compromiso siempre da resultados.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="credentials" id="credenciales">
+        <div class="container">
+            <div class="credentials-content">
+                <div class="credentials-image">
+                    <div class="trainer-circle">BP</div>
+                    <h3 style="margin-top: 20px; font-size: 2rem;">Brian Perez</h3>
+                    <p style="font-size: 1.2rem; color: var(--primary-blue);">20 años | Personal Trainer</p>
+                </div>
+                <div class="credentials-text">
+                    <h2>Credenciales y Formación</h2>
+                    <ul class="credentials-list">
+                        <li>Coach Especialista en Cambios Físicos (en curso)</li>
+                        <li>Formación en Nutrición Deportiva</li>
+                        <li>Certificado en RCP y Primeros Auxilios</li>
+                        <li>Atleta de Calistenia</li>
+                    </ul>
+                    <p style="margin-top: 30px; font-size: 1.1rem; line-height: 1.8;">
+                        Mi pasión es ayudar a las personas a descubrir su máximo potencial físico. Con formación continua en entrenamiento, nutrición y seguridad, me comprometo a brindarte el mejor servicio profesional mientras construimos juntos tu mejor versión.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+ <section class="contact" id="contacto">
+        <div class="container">
+            <h2 class="section-title">¡Contacta Conmigo!</h2>
+            <p style="text-align: center; font-size: 1.2rem; margin-bottom: 30px; color: var(--light-gray);">
+                Estoy aquí para ayudarte a comenzar tu transformación. Elige tu medio de contacto preferido:
+            </p>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <span class="contact-icon">💬</span>
+                    <h3>WhatsApp</h3>
+                    <p>Comunícate directamente conmigo. Respuesta rápida y personalizada para resolver todas tus dudas.</p>
+                    <a href="https://wa.me/5491153452005" target="_blank" class="contact-button">Enviar Mensaje</a>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-icon">📧</span>
+                    <h3>Email</h3>
+                    <p>Envíame un correo detallado con tus objetivos y te responderé con un plan personalizado.</p>
+                    <a href="mailto:brianperez.powerup@gmail.com" class="contact-button">Enviar Email</a>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-icon">📸</span>
+                    <h3>Instagram</h3>
+                    <p>Sígueme para ver transformaciones, tips de entrenamiento, recetas saludables y mucho más.</p>
+                    <a href="https://www.instagram.com/_brian_bclio?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="contact-button">Seguir en IG</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p style="font-size: 1.2rem; margin-bottom: 10px;">&copy; 2025 Power Up - Mejorando Juntos</p>
+            <p>Brian Perez - Personal Trainer Profesional</p>
+            <p style="margin-top: 20px; color: var(--primary-blue);">Disponibilidad 24/7 para tus consultas</p>
+        </div>
+    </footer>
+    <script src="./main.js"></script>
+</body>
+</html>
